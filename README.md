@@ -1,6 +1,6 @@
 #----- python-practice1
-#day-01
-# name="Rexa"
+day 1: print, variables, input
+# name=input("my name is ")
 # college="XYZ college"
 # print("my name is:", name)
 #print("college name is:", college)
