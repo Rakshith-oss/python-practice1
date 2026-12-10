@@ -1,0 +1,38 @@
+day 2: data types, operators, f-strings
+
+# age=17
+# print(type(age))
+
+# num=int(input("enter a number: "))
+# print("the num is", num)
+
+# a=19
+# b=10
+# sum=a+b
+# diff=a-b
+# product=a*b
+# division=a/b
+# print(sum)
+# print(diff)
+# print(product)
+# print(division)
+
+# num=9
+# square=num**2
+# cube=num**3
+# print(square)
+# print(cube)
+
+# a=19
+# b=10
+# print(a//b)   #quotient
+# print(a%b)    #remainder
+
+# length=19
+# breadth=10
+# area=length*breadth
+# print("the area of reactangle is =",area)
+
+# age=17
+# diff=25-age
+# print(f"i will be 25 in {diff} years")
