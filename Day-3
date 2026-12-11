@@ -1,0 +1,53 @@
+# day 3: if elif else conditions"
+
+# num=int(input("enter a number :"))
+# if num>0:
+#     print("the number is positive")
+# elif num==0:
+#     print("the number is zero")
+# elif num<0:
+#     print("the number is negative")
+
+# num=int(input("enter a number:"))
+# if num%2==0:
+#     print("the given num is even")
+# elif num%2!=0:
+#     print("the given num is odd")
+
+# a=float(input("enter a num"))
+# b=float(input("enter a num"))
+# c=float(input("enter a num"))
+# if a>b and a>c:
+#     print("a is largest")
+# elif b>a and b>c:
+#     print("b is largest")
+# else:
+#     print("c is largest")
+
+# year=int(input("enter year : "))
+# if (year%4==0 and year%100!=0) or (year%400==0):
+#     print("the year is leap year")
+# else:
+#     print("the year is not leap year")
+
+# obj=input("enter a character : ").lower()
+# if obj in "aeiou":
+#     print("the obj is vowel")
+# else:
+#     print("the obj is consonant")
+
+# num=int(input("enter a number : "))
+# if num%3==0 and num%5==0:
+#     print("the num is divisible by 3 and 5")
+# else:
+#     print("the num is not divisible by 3 and 5")
+
+# side1=float(input("enter side1 : "))
+# side2=float(input("enter side2 : "))
+# side3=float(input("enter side3 : "))
+# if side1==side2==side3:
+#     print("the triangle is equilateral")
+# elif side1==side2 or side2==side3 or side3==side1:
+#     print("the triangle is issoceles")
+# else:
+#     print("the triangle is scalene")
