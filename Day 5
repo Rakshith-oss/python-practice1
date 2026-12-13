@@ -25,3 +25,13 @@ day 5: strings
 #     print("the given word is palindrome")
 # else:
 #     print("the given word is not palindrome")
+
+# s=input("enter a name : ")
+# count=0
+# for i in s:
+#     if i in "aeiou":
+#         count+=1
+# print(count)
+
+# name="rakshith"
+# print(name.count("h"))
