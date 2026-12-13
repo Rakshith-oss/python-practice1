@@ -9,3 +9,10 @@ day 5: strings
 # print("hello".count("l")) 
 # print("hello".find("e"))  
 # print("hello".isalpha()) 
+
+# name="Rexa"
+# print(len(name))
+
+# name="rakshith"
+# print(name[0])
+# print(name[-1])
