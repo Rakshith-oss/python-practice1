@@ -16,3 +16,12 @@ day 5: strings
 # name="rakshith"
 # print(name[0])
 # print(name[-1])
+
+# name="rakshith"
+# print(name[::-1])
+
+# word="malayalam"
+# if word[::-1]==word:
+#     print("the given word is palindrome")
+# else:
+#     print("the given word is not palindrome")
