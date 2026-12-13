@@ -35,3 +35,7 @@ day 5: strings
 
 # name="rakshith"
 # print(name.count("h"))
+
+# name="Rakshith"
+# print(name.lower())
+# print(name.upper())
