@@ -1,0 +1,11 @@
+day 5: strings
+
+# s = "  Hello World  "
+# print(s.upper())         
+# print(s.lower())          
+# print(s.strip())          
+# print(s.replace("l", "L"))
+# print("a,b,c".split(","))  
+# print("hello".count("l")) 
+# print("hello".find("e"))  
+# print("hello".isalpha()) 
