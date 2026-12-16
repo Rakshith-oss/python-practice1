@@ -1,0 +1,62 @@
+#-----------day 6: lists
+
+# marks=[23,34,45,56,67,77]
+# print(marks[0])
+# print(marks[-1])
+# print(len(marks))
+
+#---Unlike strings, lists are mutable, meaning you can change them in place:
+
+# marks=[23,34,45,56,67,77]
+# marks[1]=95
+# print(marks)
+
+# nums = [10, 20, 30, 40, 50]
+# print(nums[1:4])
+# print(nums[:3])    
+# print(nums[::-1])   
+
+# num=[10,20,30,40,50,60]
+# num.append(70)        # adds at the end:
+# num.pop()             # removes the last item:
+# num.insert(1,80)         #adds 99 at index 1
+# num.remove(10)           # removes the first 10
+# num.sort()               #arranges the list ascending order 
+# num.reverse()             # reverses in place
+# print(num)
+
+# marks=[88,77,99]
+# for m in marks:
+#     print(m)
+
+# for i in range(len(marks)):
+#     print(i,marks[i])      #when you need the index too
+
+# n=int(input("enter a number: "))            #Taking a list as input
+# num=[]
+# for i in range(n):
+#     x=int(input(f"enter a number {i +1} : "))
+#     num.append(x)
+# print(num)
+
+# list=[10,20,30,40,50,60]
+# sum=sum(list)
+# avg=sum/len(list)
+# print(sum)
+# print(avg)
+
+# num=[10,20,30,40,50,60]
+# max=max(num)
+# min=min(num)
+# print(max)
+# print(min)
+
+# num=[10,25,30,45,50,65]
+# even=0
+# odd=0
+# for x in num:
+#     if x%2==0:
+#         even+=1
+#     else:
+#         odd+=1
+# print(f"even={even}, odd={odd}")
